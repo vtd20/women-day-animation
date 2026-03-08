@@ -152,7 +152,7 @@ function loop(now) {
   ctx.fillStyle = "rgb(255, 180, 220)";
   ctx.font = "bold 46px Arial";
   ctx.textAlign = "center";
-  ctx.fillText("Happy Women Day 8/3 2026", WIDTH / 2, HEIGHT - 70);
+  ctx.fillText("Happy Women Day 8/3", WIDTH / 2, HEIGHT - 70);
 
   ctx.fillStyle = "rgb(150, 150, 255)";
   ctx.font = "italic 20px Arial";
